@@ -11,7 +11,7 @@ Follow the steps below to create your Solenoid LXC tarball. This would be useful
 
 The entire environment can be replicated on any environment running vagrant, provided there is at least 4.5GB of space available. The topology includes on IOS-XRv router (3.5G RAM) and an Ubuntu instance (501MB RAM).  
 
-Clone the Solenoid code from here: https://cto-github.cisco.com/lisroach/Solenoid.git
+Clone the Solenoid code from here: https://github.com/ios-xr/Solenoid.git
 
 ### Spin up the Ubuntu devbox:
 
