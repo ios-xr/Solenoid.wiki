@@ -99,7 +99,7 @@ group demo {
                 updates;
                 neighbor-changes;
             }
-            run /usr/bin/env python /home/ubuntu/Solenoid/solenoid/edit_rib.py;
+            run /usr/bin/env python /home/ubuntu/Solenoid/solenoid/edit_rib.py -f '/home/ubuntu/Solenoid/filter.txt';
         }
 
         neighbor 11.1.1.20 {
