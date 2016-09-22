@@ -63,7 +63,7 @@ sudo pip install virtualenv exabgp
 Now, download Solenoid from github. Using the Solenoid directory, we can install the remaining dependencies with the setup.py installation script. 
 
 ```
-git clone https://cto-github.cisco.com/lisroach/Solenoid.git
+git clone https://github.com/ios-xr/Solenoid.git
 cd Solenoid
 virtualenv venv
 source venv/bin/activate
