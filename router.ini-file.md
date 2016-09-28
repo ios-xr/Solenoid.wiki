@@ -2,6 +2,8 @@
 
 Confused about the `router.ini` file? Interested in learning more about exaBGP? This is the wiki page for you!
 
+Check out [exaBGP's Wiki](https://github.com/Exa-Networks/exabgp/wiki) for more information direct from the source. 
+
 
 Let's take a look at an example file:
 ```
