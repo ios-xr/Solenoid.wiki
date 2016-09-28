@@ -160,5 +160,5 @@ Well, Vagrant also automatically shares a certain directory with your laptop (fo
 >
 ```
 
-Now you have your solenoid tar ball! You can complete launching your vagrant instances with `ENV=local vagrant up`. 
+Now you have your solenoid tar ball!
 
