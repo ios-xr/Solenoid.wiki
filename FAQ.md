@@ -1,3 +1,13 @@
+**How do I know if it is working?**
+
+Check the output of exaBGP (with `screen –r exabgp`), you should see “INFO” messages with HTTP Status codes. See the table below for a working example. A status code of “204 – No content” is a successful message, meaning “ The server has successfully fulfilled the request and that there is no additional content to send in the response payload body.”
+
+`Date & Time	            Msg Level	PID	Msg Source	Message	HTTP Code	HTTP Meaning`
+
+`Wed, 06 Jul 2016 01:34:57 | INFO     | 4107   | solenoid      | WITHDRAW | 204 | No Content`
+
+`Wed, 06 Jul 2016 01:35:03 | INFO     | 4107   | solenoid      | ANNOUNCE | 204 | No Content`
+
 **Can I run this on a host?**
 
 Yes, Solenoid can be run in a container on the IOS-XR or on a host, with identical functionality. 
@@ -10,22 +20,16 @@ This functionality is currently being tested, and once testing is complete you w
 
 No it has not, it currently only runs with exaBGP.
 
-**How do I know if it is working?**
-
-Check the output of exaBGP (with `screen –r exabgp`), you should see “INFO” messages with HTTP Status codes. See the table below for a working example. A status code of “204 – No content” is a successful message, meaning “ The server has successfully fulfilled the request and that there is no additional content to send in the response payload body.”
-
-`Date & Time	            Msg Level	PID	Msg Source	Message	HTTP Code	HTTP Meaning`
-
-`Wed, 06 Jul 2016 01:34:57 | INFO     | 4107   | solenoid      | WITHDRAW | 204 | No Content`
-
-`Wed, 06 Jul 2016 01:35:03 | INFO     | 4107   | solenoid      | ANNOUNCE | 204 | No Content`
-
 **I am getting error messages in my unit tests**
 
 If you are running the integration tests, be sure another instance of Solenoid is not already running. If you are using the vagrant boxes a Solenoid is running by default in the exabgp screen.
 
 
 If you are seeing something other than "OK" as the final line of your unittests, such as "failures" or "errors", please file a bug on the Issues page.
+
+**While Solenoid is running I am having trouble configuring my IOS-XR router.**
+
+The IOS-XR routers are 'blocking' routers, meaning only one person (or application) can make a change to the router at a time. If a change is attempted while something/someone is already configuring the router, that change will be blocked. Solenoid is actively, and unpredictably, making changes to the router while it is on. This could mean that configuration changes to the router are being blocked because Solenoid is currently making a change. If anyone has theories on how to mitigate this problem, please let us know :)
 
 **I am having trouble formatting my config file**
 
