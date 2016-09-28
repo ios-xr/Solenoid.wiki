@@ -1,3 +1,5 @@
+## Configuring exaBGP
+
 Confused about the `router.ini` file? Interested in learning more about exaBGP? This is the wiki page for you!
 
 
@@ -60,4 +62,28 @@ receive {
 
 We want to receive parsed data of update type as well as neighbor-changes (connections to and dropped from the neighbor).
 
+```
+run /usr/bin/env python /home/ubuntu/Solenoid/solenoid/edit_rib.py -f /home/ubuntu/Solenoid/filter.txt;
+```
 
+This line runs a custom script. The `/usr/bin/env python` is the path to my python instance. If you were running a bash file, something like `/bin/bash/` might be more appropriate.
+
+
+`/home/ubuntu/Solenoid/solenoid/edit_rib.py` is the file that launches Solenoid. Solenoid can receive as an argument a file (hence the -f denotation). That file will be used for filtering, so `-f /home/ubuntu/Solenoid/filter.txt` tells Solenoid to look in the filter.txt file for filtering information.
+
+
+`neighbor 11.1.1.20 {`
+
+The BGP neighbor's address.
+
+`local-address 11.1.1.10;`
+
+The current router's IP.
+
+`local-as 65000;`
+
+The BGP AS of your current BGP instance.
+
+`peer-as 65000;`
+
+The AS of the BGP neighbor. EBGP and IBGP are supported with exaBGP.
