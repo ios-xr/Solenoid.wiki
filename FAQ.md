@@ -20,7 +20,7 @@ This functionality is currently being tested, and once testing is complete you w
 
 No it has not, it currently only runs with exaBGP.
 
-**I am getting error messages in my unit tests**
+**I am getting error messages in my unit tests.**
 
 If you are running the integration tests, be sure another instance of Solenoid is not already running. If you are using the vagrant boxes a Solenoid is running by default in the exabgp screen.
 
@@ -31,7 +31,7 @@ If you are seeing something other than "OK" as the final line of your unittests,
 
 The IOS-XR routers are 'blocking' routers, meaning only one person (or application) can make a change to the router at a time. If a change is attempted while something/someone is already configuring the router, that change will be blocked. Solenoid is actively, and unpredictably, making changes to the router while it is on. This could mean that configuration changes to the router are being blocked because Solenoid is currently making a change. If anyone has theories on how to mitigate this problem, please let us know :)
 
-**I am having trouble formatting my config file**
+**I am having trouble formatting my config file.**
 
 Check out the solenoid.config section of the Wiki for a lot more detail on the config file.
 
