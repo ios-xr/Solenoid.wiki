@@ -162,3 +162,10 @@ Well, Vagrant also automatically shares a certain directory with your laptop (fo
 
 Now you have your solenoid tar ball!
 
+For information about launching and using your LXC, please refer to [IOS-XR toolbox](https://xrdocs.github.io/application-hosting/tutorials/2016-06-16-xr-toolbox-part-4-bring-your-own-container-lxc-app/).
+
+Once it is up and running on the IOS-XR, you can access your container with:
+
+`ssh -p 58822 ubuntu@localhost`
+
+Password: ubuntu
