@@ -20,6 +20,10 @@ This functionality is currently being tested, and once testing is complete you w
 
 No it has not, it currently only runs with exaBGP.
 
+**I am getting some crazy permissions when pip installing grpcio. What do?**
+
+Installing gRPC outside of a virtualenv is challenging. We recommend you either switch to using a virtualenv, or consult the [grpc install instructions](https://pypi.python.org/pypi/grpcio).
+
 **I am getting error messages in my unit tests.**
 
 If you are running the integration tests, be sure another instance of Solenoid is not already running. If you are using the vagrant boxes a Solenoid is running by default in the exabgp screen.
