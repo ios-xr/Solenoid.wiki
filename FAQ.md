@@ -20,7 +20,7 @@ This functionality is currently being tested, and once testing is complete you w
 
 No it has not, it currently only runs with exaBGP.
 
-**I am getting some crazy permissions when pip installing grpcio. What do?**
+**I am getting some crazy permissions errors when pip installing grpcio. What do?**
 
 Installing gRPC outside of a virtualenv is challenging. We recommend you either switch to using a virtualenv, or consult the [grpc install instructions](https://pypi.python.org/pypi/grpcio).
 
